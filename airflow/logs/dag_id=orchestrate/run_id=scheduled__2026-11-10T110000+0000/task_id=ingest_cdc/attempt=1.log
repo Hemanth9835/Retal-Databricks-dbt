@@ -1,0 +1,3 @@
+{"timestamp":"2026-11-22T07:17:43.170492Z","level":"info","event":"::group::Pre Execute","ti_id":"01a2021b-6781-7579-af38-61495ce9542e","logger":"task","filename":"task_runner.py","lineno":2580}
+{"timestamp":"2026-11-22T07:18:41.035868Z","level":"info","event":"::endgroup::","ti_id":"01a2021b-6781-7579-af38-61495ce9542e","logger":"task"}
+{"timestamp":"2026-11-22T07:18:41.196764Z","level":"error","event":"Could not reach the Execution API server. Verify the `[core] execution_api_server_url` (or `[api] base_url`) setting points at a reachable Airflow API server.","ti_id":"01a2021b-6781-7579-af38-61495ce9542e","server":"http://airflow-apiserver:8080/execution/","error":"[Errno -3] Temporary failure in name resolution","logger":"task"}

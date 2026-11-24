@@ -1,0 +1,11 @@
+wallmart_data_engineering:
+  outputs:
+    dev:
+      catalog: wallmart
+      host: dbc-6ab4996e-bf58.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/60fba05dad7afd1c
+      schema: dbt_schema
+      threads: 1
+      token: dapia071162beec9e7e38f8a2ba8afc97c1c
+      type: databricks
+  target: dev

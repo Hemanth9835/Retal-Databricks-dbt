@@ -1,0 +1,11 @@
+sources:
+  - name: wallmart_databricks
+    database: wallmart  
+    schema: bronze  
+    tables:
+      - name: orders
+      - name: customers
+      - name: order_items
+      - name: products
+      - name: employees
+      - name: stores
